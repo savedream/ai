@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"id":"F0_01","function":"maum_0","function_name":"상황 설명","reference":"환자가 숨을 전혀 쉬지 않아요","expected_output":"<maum_0>(situation=1, conscious=-1, breathing=0, bleeding=-1, movement=-1, scene_danger=-1)<maum_end>"},
+    {"id":"F1_01","function":"maum_1","function_name":"확인 응답","reference":"네 맞습니다","expected_output":"<maum_1>(answer=1, conscious=-1, breathing=-1, bleeding=-1, movement=-1, scene_danger=-1)<maum_end>"},
+    {"id":"F2_01","function":"maum_2","function_name":"정정","reference":"아까 숨이 없다고 했는데 다시 보니 숨을 쉬어요","expected_output":"<maum_2>(conscious=-1, breathing=1, bleeding=-1, movement=-1, scene_danger=-1)<maum_end>"},
+    {"id":"F3_01","function":"maum_3","function_name":"반복 요청","reference":"바로 전 설명만 천천히 다시 읽어 주세요","expected_output":"<maum_3>(scope=1, speed=1)<maum_end>"},
+    {"id":"F4_01","function":"maum_4","function_name":"기능 요청","reference":"박자 소리 좀 켜 줄래요","expected_output":"<maum_4>(object=2, type=1)<maum_end>"},
+    {"id":"F5_01","function":"maum_5","function_name":"기타","reference":"오늘 별자리 운세가 궁금해요","expected_output":"<maum_5>(type=1)<maum_end>"}
+  ]
+}

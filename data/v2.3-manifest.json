@@ -1,0 +1,58 @@
+{
+  "version": "v2.3-2026-10-28",
+  "seed": 42,
+  "source_workbook": "[7]1팀_살려드림_응급안내키트_SUDA_싱글턴데이터셋.xlsx",
+  "old_train_rows_preserved": 5523,
+  "old_train_final_preserved": 6902,
+  "new_train": 240,
+  "new_space_selected": 60,
+  "review": "작성자가 규칙을 대조하고 자동 검사함. 독립 사람 검수 및 실제 모델 학습은 아직 하지 않음.",
+  "roles": {
+    "dev": "매 epoch 모델 선택에만 사용, 학습 손실에 넣지 않음",
+    "test": "선정 완료 후 실행하는 추가 도전 평가; 일반 사용자 분포 전체 대표 아님",
+    "eval": "v2.2 회귀 평가, 이전 오류 분석에 사용된 문장",
+    "diagnostic": "v2.2 진단, 이전 보강 방향 결정에 사용"
+  },
+  "files": {
+    "train.jsonl": {
+      "sha256": "f720da92794b50d428e4903bc95ecc6b52869f378d7cc4e323405ad630110a98",
+      "rows": 5763
+    },
+    "with_space.jsonl": {
+      "sha256": "dc5b9a7f8482347072f24124e60c7c09b761fe5347b89da21e9a0afc2ffd4b05",
+      "rows": 5757
+    },
+    "train_final.jsonl": {
+      "sha256": "fa306b5b983f0098163826e5d4b3108ebe6f77be065e5841aced8d4897ea20d3",
+      "rows": 7202
+    },
+    "eval.jsonl": {
+      "sha256": "5d6329788bcdb1b7a497320ff0a79ee4f2a7c1ae7ddc1297c7b54047f3917a63",
+      "rows": 401
+    },
+    "boundary.jsonl": {
+      "sha256": "54ec7239c4fdcc7accb40343c97849686b64f002be2e196f1ce08e041901266e",
+      "rows": 91
+    },
+    "diagnostic.jsonl": {
+      "sha256": "29e1114f304bf6e336553b43dacfbcee1409656217b0bd6f5fde39eb29039362",
+      "rows": 72
+    },
+    "dev.jsonl": {
+      "sha256": "e27b084c96e72e89b30ea3e9fd92174f57c2a283bec5e666e31da22d5724b43e",
+      "rows": 120
+    },
+    "test.jsonl": {
+      "sha256": "f2201ee4f54e7e69d7d7eba0b7a43371b7abb981927a8d1823346ea688182953",
+      "rows": 120
+    },
+    "augmentation_train.jsonl": {
+      "sha256": "5fbc4881050d08d19671d9c4f0370b6d34f6db1c454ae580a927078c974c317c",
+      "rows": 240
+    },
+    "runtime_v23.py": {
+      "sha256": "0c5646d7ed409b16a3231a5b426259705619e47a22fbdbc7a7062ba7e16eb87b",
+      "rows": null
+    }
+  }
+}

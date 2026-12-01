@@ -1,0 +1,16 @@
+{
+  "prompt": "Below is the query from the users, please choose the correct function and generate the parameters to call the function. Query: ",
+  "chat_template": "{%- for message in messages %}{%- if message.role == 'user' %}{{ bos_token }}{{ 'Below is the query from the users, please choose the correct function and generate the parameters to call the function. Query: ' }}{{ message.content }}{{ ' Response:' }}{%- elif message.role == 'assistant' %}{{ message.content }}{%- endif %}{%- endfor %}",
+  "tokens": {
+    "<maum_0>": 128256,
+    "<maum_1>": 128257,
+    "<maum_2>": 128258,
+    "<maum_3>": 128259,
+    "<maum_4>": 128260,
+    "<maum_5>": 128261,
+    "<maum_end>": 128262
+  },
+  "eos_token_id": 128262,
+  "max_new_tokens": 48,
+  "do_sample": false
+}

@@ -1,0 +1,16 @@
+{
+  "model_dir": "models/llm/merged",
+  "prompt_spec": "prompt_spec.json",
+  "function_schema": "../../training/runtime_v23.py",
+  "speech_model": "models/sensevoice/model.int8.onnx",
+  "speech_tokens": "models/sensevoice/tokens.txt",
+  "language": "ko",
+  "use_itn": false,
+  "normalization": "basic",
+  "llm_dtype": "float16",
+  "llm_threads": 4,
+  "stt_threads": 2,
+  "max_input_tokens": 256,
+  "max_audio_seconds": 60,
+  "record_seconds": 6
+}

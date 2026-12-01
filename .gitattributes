@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# The original v2.3 manifest verifies the exact runtime bytes.
+training/runtime_v23.py -text
